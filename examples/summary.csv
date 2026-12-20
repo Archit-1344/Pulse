@@ -1,0 +1,6 @@
+﻿Version,Update,Effective,Budget INR,Spend INR,Remaining INR,Spend change INR,Completed,Planned future,Cancelled,Moved this step,Unassigned all day
+0,baseline,09:00,500000,379200,120800,0,0,30,0,0,None
+1,speaker,10:00,500000,367900,132100,-11300,5,24,1,0,None
+2,closure,11:00,500000,362300,137700,-5600,10,19,1,5,None
+3,budget,13:00,350000,349500,500,-12800,14,14,2,0,None
+4,advance,Close,350000,349500,500,0,28,0,2,0,None

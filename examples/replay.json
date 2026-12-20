@@ -1,0 +1,5812 @@
+{
+  "festival": {
+    "name": "Pulse Fest",
+    "attendees": 5000,
+    "budget": 500000,
+    "slots": [
+      "09:00",
+      "10:00",
+      "11:00",
+      "13:00",
+      "14:00",
+      "15:00"
+    ],
+    "minutes": 60,
+    "venues": [
+      {
+        "id": "V01",
+        "name": "Main Arena",
+        "capacity": 2200,
+        "cost": 7500,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "stage"
+        ]
+      },
+      {
+        "id": "V02",
+        "name": "Senate Hall",
+        "capacity": 700,
+        "cost": 3800,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "screen",
+          "mic"
+        ]
+      },
+      {
+        "id": "V03",
+        "name": "Maker Lab",
+        "capacity": 240,
+        "cost": 2400,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "lab",
+          "screen"
+        ]
+      },
+      {
+        "id": "V04",
+        "name": "Studio East",
+        "capacity": 120,
+        "cost": 900,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "lab",
+          "art"
+        ]
+      },
+      {
+        "id": "V05",
+        "name": "Innovation Hub",
+        "capacity": 220,
+        "cost": 3100,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "lab",
+          "screen"
+        ]
+      },
+      {
+        "id": "V06",
+        "name": "Courtyard",
+        "capacity": 400,
+        "cost": 1700,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "mic",
+          "art"
+        ]
+      },
+      {
+        "id": "V07",
+        "name": "Black Box",
+        "capacity": 320,
+        "cost": 2300,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "mic",
+          "screen"
+        ]
+      },
+      {
+        "id": "V08",
+        "name": "Arts Pavilion",
+        "capacity": 450,
+        "cost": 2800,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "art",
+          "mic"
+        ]
+      },
+      {
+        "id": "V09",
+        "name": "Lecture Hall",
+        "capacity": 350,
+        "cost": 1900,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "screen",
+          "mic"
+        ]
+      },
+      {
+        "id": "V10",
+        "name": "West Lawn",
+        "capacity": 950,
+        "cost": 4500,
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "equipment": [
+          "stage",
+          "mic"
+        ]
+      }
+    ],
+    "volunteers": [
+      {
+        "id": "P01",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P02",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P03",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P04",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P05",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P06",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P07",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P08",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P09",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P10",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P11",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P12",
+        "slots": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "P13",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P14",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P15",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P16",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P17",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P18",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P19",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P20",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P21",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P22",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P23",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P24",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P25",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P26",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P27",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P28",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P29",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P30",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P31",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P32",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P33",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P34",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P35",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P36",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P37",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P38",
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P39",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P40",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P41",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P42",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P43",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P44",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P45",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P46",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P47",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P48",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P49",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P50",
+        "slots": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "E001",
+        "name": "Opening ceremony",
+        "attendance": 1800,
+        "staff": 9,
+        "cost": 13600,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          0
+        ],
+        "preferred": "V01",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E002",
+        "name": "Design sprint",
+        "attendance": 160,
+        "staff": 5,
+        "cost": 8800,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          0,
+          1
+        ],
+        "preferred": "V03",
+        "equipment": [
+          "lab"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E003",
+        "name": "Campus quiz",
+        "attendance": 420,
+        "staff": 6,
+        "cost": 8500,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          0,
+          1
+        ],
+        "preferred": "V02",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E004",
+        "name": "Street theatre",
+        "attendance": 280,
+        "staff": 5,
+        "cost": 6200,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          0,
+          1
+        ],
+        "preferred": "V06",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E005",
+        "name": "Lens walk",
+        "attendance": 95,
+        "staff": 4,
+        "cost": 7800,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          0,
+          1
+        ],
+        "preferred": "V08",
+        "equipment": [
+          "art"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E006",
+        "name": "Founders forum",
+        "attendance": 530,
+        "staff": 6,
+        "cost": 14600,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          1
+        ],
+        "preferred": "V02",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": "S01"
+      },
+      {
+        "id": "E007",
+        "name": "Robotics lab",
+        "attendance": 180,
+        "staff": 5,
+        "cost": 8300,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          1,
+          2
+        ],
+        "preferred": "V03",
+        "equipment": [
+          "lab"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E008",
+        "name": "Poetry slam",
+        "attendance": 210,
+        "staff": 5,
+        "cost": 8000,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          1,
+          2
+        ],
+        "preferred": "V07",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E009",
+        "name": "Clay studio",
+        "attendance": 100,
+        "staff": 4,
+        "cost": 7200,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          1,
+          2
+        ],
+        "preferred": "V04",
+        "equipment": [
+          "art"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E010",
+        "name": "Beatbox battle",
+        "attendance": 610,
+        "staff": 6,
+        "cost": 7300,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          1,
+          2
+        ],
+        "preferred": "V10",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E011",
+        "name": "Indie showcase",
+        "attendance": 1500,
+        "staff": 9,
+        "cost": 14100,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          2
+        ],
+        "preferred": "V01",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E012",
+        "name": "Product teardown",
+        "attendance": 300,
+        "staff": 5,
+        "cost": 9300,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          2,
+          3
+        ],
+        "preferred": "V09",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E013",
+        "name": "Debate finals",
+        "attendance": 480,
+        "staff": 6,
+        "cost": 7500,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          2,
+          3
+        ],
+        "preferred": "V02",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": "S02"
+      },
+      {
+        "id": "E014",
+        "name": "Printmaking",
+        "attendance": 115,
+        "staff": 4,
+        "cost": 6700,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          2,
+          3
+        ],
+        "preferred": "V08",
+        "equipment": [
+          "art"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E015",
+        "name": "Acoustic hour",
+        "attendance": 280,
+        "staff": 5,
+        "cost": 8300,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          2,
+          3
+        ],
+        "preferred": "V06",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E016",
+        "name": "Dance showdown",
+        "attendance": 1550,
+        "staff": 9,
+        "cost": 13600,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          3
+        ],
+        "preferred": "V01",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E017",
+        "name": "AI workshop",
+        "attendance": 200,
+        "staff": 5,
+        "cost": 8800,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          3,
+          4
+        ],
+        "preferred": "V03",
+        "equipment": [
+          "lab"
+        ],
+        "speaker": "S03"
+      },
+      {
+        "id": "E018",
+        "name": "Open mic",
+        "attendance": 270,
+        "staff": 5,
+        "cost": 8500,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          3,
+          4
+        ],
+        "preferred": "V08",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E019",
+        "name": "Film screening",
+        "attendance": 250,
+        "staff": 5,
+        "cost": 6200,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          3,
+          4
+        ],
+        "preferred": "V07",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E020",
+        "name": "Code relay",
+        "attendance": 105,
+        "staff": 4,
+        "cost": 7800,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          3,
+          4
+        ],
+        "preferred": "V05",
+        "equipment": [
+          "lab"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E021",
+        "name": "Battle of bands",
+        "attendance": 1800,
+        "staff": 9,
+        "cost": 14600,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          4
+        ],
+        "preferred": "V01",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E022",
+        "name": "Creative coding",
+        "attendance": 195,
+        "staff": 5,
+        "cost": 8300,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          4,
+          5
+        ],
+        "preferred": "V05",
+        "equipment": [
+          "lab"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E023",
+        "name": "Model UN",
+        "attendance": 540,
+        "staff": 6,
+        "cost": 8000,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          4,
+          5
+        ],
+        "preferred": "V02",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E024",
+        "name": "Food stories",
+        "attendance": 230,
+        "staff": 5,
+        "cost": 7200,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          4,
+          5
+        ],
+        "preferred": "V09",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": "S04"
+      },
+      {
+        "id": "E025",
+        "name": "Mural jam",
+        "attendance": 210,
+        "staff": 5,
+        "cost": 7300,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          4,
+          5
+        ],
+        "preferred": "V08",
+        "equipment": [
+          "art"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E026",
+        "name": "Closing concert",
+        "attendance": 2100,
+        "staff": 9,
+        "cost": 14100,
+        "deposit": 500,
+        "priority": 5,
+        "slots": [
+          5
+        ],
+        "preferred": "V01",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E027",
+        "name": "Awards night",
+        "attendance": 650,
+        "staff": 6,
+        "cost": 9300,
+        "deposit": 0,
+        "priority": 4,
+        "slots": [
+          5
+        ],
+        "preferred": "V02",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E028",
+        "name": "Improv jam",
+        "attendance": 310,
+        "staff": 6,
+        "cost": 7500,
+        "deposit": 0,
+        "priority": 3,
+        "slots": [
+          5
+        ],
+        "preferred": "V06",
+        "equipment": [
+          "mic"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E029",
+        "name": "Short film awards",
+        "attendance": 290,
+        "staff": 5,
+        "cost": 6700,
+        "deposit": 0,
+        "priority": 2,
+        "slots": [
+          5
+        ],
+        "preferred": "V07",
+        "equipment": [
+          "screen"
+        ],
+        "speaker": null
+      },
+      {
+        "id": "E030",
+        "name": "Choral showcase",
+        "attendance": 650,
+        "staff": 6,
+        "cost": 8300,
+        "deposit": 0,
+        "priority": 1,
+        "slots": [
+          5
+        ],
+        "preferred": "V10",
+        "equipment": [
+          "stage"
+        ],
+        "speaker": null
+      }
+    ]
+  },
+  "updates": [
+    {
+      "kind": "speaker",
+      "at": 1,
+      "targets": [
+        "S02"
+      ],
+      "amount": null
+    },
+    {
+      "kind": "closure",
+      "at": 2,
+      "targets": [
+        "V03",
+        "V08"
+      ],
+      "amount": null
+    },
+    {
+      "kind": "budget",
+      "at": 3,
+      "targets": [],
+      "amount": 350000
+    },
+    {
+      "kind": "advance",
+      "at": 6,
+      "targets": [],
+      "amount": null
+    }
+  ],
+  "versions": [
+    {
+      "at": 0,
+      "budget": 500000,
+      "closed": [],
+      "missing": [],
+      "version": 0,
+      "rows": [
+        {
+          "id": "E001",
+          "slot": 0,
+          "room": "V01",
+          "team": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E002",
+          "slot": 0,
+          "room": "V03",
+          "team": [
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E003",
+          "slot": 0,
+          "room": "V02",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 6,
+          "cost": 12300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E004",
+          "slot": 0,
+          "room": "V06",
+          "team": [
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25"
+          ],
+          "staff": 5,
+          "cost": 7900,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E005",
+          "slot": 0,
+          "room": "V08",
+          "team": [
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 4,
+          "cost": 10600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E006",
+          "slot": 1,
+          "room": "V02",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35"
+          ],
+          "staff": 6,
+          "cost": 18400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E007",
+          "slot": 1,
+          "room": "V03",
+          "team": [
+            "P36",
+            "P37",
+            "P38",
+            "P01",
+            "P02"
+          ],
+          "staff": 5,
+          "cost": 10700,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E008",
+          "slot": 1,
+          "room": "V07",
+          "team": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "staff": 5,
+          "cost": 10300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E009",
+          "slot": 1,
+          "room": "V04",
+          "team": [
+            "P08",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "staff": 4,
+          "cost": 8100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E010",
+          "slot": 1,
+          "room": "V10",
+          "team": [
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E011",
+          "slot": 2,
+          "room": "V01",
+          "team": [
+            "P18",
+            "P19",
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25",
+            "P26"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E012",
+          "slot": 2,
+          "room": "V09",
+          "team": [
+            "P27",
+            "P28",
+            "P29",
+            "P30",
+            "P31"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E013",
+          "slot": 2,
+          "room": "V02",
+          "team": [
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36",
+            "P37"
+          ],
+          "staff": 6,
+          "cost": 11300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E014",
+          "slot": 2,
+          "room": "V08",
+          "team": [
+            "P38",
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "staff": 4,
+          "cost": 9500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E015",
+          "slot": 2,
+          "room": "V06",
+          "team": [
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "staff": 5,
+          "cost": 10000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E016",
+          "slot": 3,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E017",
+          "slot": 3,
+          "room": "V03",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E018",
+          "slot": 3,
+          "room": "V08",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "staff": 5,
+          "cost": 11300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E019",
+          "slot": 3,
+          "room": "V07",
+          "team": [
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ],
+          "staff": 5,
+          "cost": 8500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E020",
+          "slot": 3,
+          "room": "V05",
+          "team": [
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ],
+          "staff": 4,
+          "cost": 10900,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E021",
+          "slot": 4,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 22100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E022",
+          "slot": 4,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P29",
+            "P30"
+          ],
+          "staff": 5,
+          "cost": 11400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E023",
+          "slot": 4,
+          "room": "V02",
+          "team": [
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E024",
+          "slot": 4,
+          "room": "V09",
+          "team": [
+            "P37",
+            "P38",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "staff": 5,
+          "cost": 9100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E025",
+          "slot": 4,
+          "room": "V08",
+          "team": [
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 5,
+          "cost": 10100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E026",
+          "slot": 5,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E027",
+          "slot": 5,
+          "room": "V02",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P21",
+            "P22",
+            "P23"
+          ],
+          "staff": 6,
+          "cost": 13100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E028",
+          "slot": 5,
+          "room": "V06",
+          "team": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 6,
+          "cost": 9200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E029",
+          "slot": 5,
+          "room": "V07",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E030",
+          "slot": 5,
+          "room": "V10",
+          "team": [
+            "P35",
+            "P36",
+            "P37",
+            "P38",
+            "P13",
+            "P14"
+          ],
+          "staff": 6,
+          "cost": 12800,
+          "status": "Scheduled"
+        }
+      ],
+      "optimal": true,
+      "update": null,
+      "spend": 379200,
+      "incurred": 3000,
+      "committed": 376200,
+      "delta": 0,
+      "completed": 0,
+      "retained": 30,
+      "unassigned": [
+        [
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28",
+          "P29"
+        ],
+        [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17"
+        ],
+        [
+          "P29",
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28"
+        ],
+        [
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20"
+        ]
+      ],
+      "off": [
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      ],
+      "unused": [],
+      "remaining": 120800,
+      "changes": []
+    },
+    {
+      "at": 1,
+      "budget": 500000,
+      "closed": [],
+      "missing": [
+        "S02"
+      ],
+      "version": 1,
+      "rows": [
+        {
+          "id": "E001",
+          "slot": 0,
+          "room": "V01",
+          "team": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Completed"
+        },
+        {
+          "id": "E002",
+          "slot": 0,
+          "room": "V03",
+          "team": [
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E003",
+          "slot": 0,
+          "room": "V02",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 6,
+          "cost": 12300,
+          "status": "Completed"
+        },
+        {
+          "id": "E004",
+          "slot": 0,
+          "room": "V06",
+          "team": [
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25"
+          ],
+          "staff": 5,
+          "cost": 7900,
+          "status": "Completed"
+        },
+        {
+          "id": "E005",
+          "slot": 0,
+          "room": "V08",
+          "team": [
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 4,
+          "cost": 10600,
+          "status": "Completed"
+        },
+        {
+          "id": "E006",
+          "slot": 1,
+          "room": "V02",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35"
+          ],
+          "staff": 6,
+          "cost": 18400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E007",
+          "slot": 1,
+          "room": "V03",
+          "team": [
+            "P36",
+            "P37",
+            "P38",
+            "P01",
+            "P02"
+          ],
+          "staff": 5,
+          "cost": 10700,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E008",
+          "slot": 1,
+          "room": "V07",
+          "team": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "staff": 5,
+          "cost": 10300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E009",
+          "slot": 1,
+          "room": "V04",
+          "team": [
+            "P08",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "staff": 4,
+          "cost": 8100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E010",
+          "slot": 1,
+          "room": "V10",
+          "team": [
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E011",
+          "slot": 2,
+          "room": "V01",
+          "team": [
+            "P18",
+            "P19",
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25",
+            "P26"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E012",
+          "slot": 2,
+          "room": "V09",
+          "team": [
+            "P27",
+            "P28",
+            "P29",
+            "P30",
+            "P31"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E013",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        },
+        {
+          "id": "E014",
+          "slot": 2,
+          "room": "V08",
+          "team": [
+            "P38",
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "staff": 4,
+          "cost": 9500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E015",
+          "slot": 2,
+          "room": "V06",
+          "team": [
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "staff": 5,
+          "cost": 10000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E016",
+          "slot": 3,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E017",
+          "slot": 3,
+          "room": "V03",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E018",
+          "slot": 3,
+          "room": "V08",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "staff": 5,
+          "cost": 11300,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E019",
+          "slot": 3,
+          "room": "V07",
+          "team": [
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ],
+          "staff": 5,
+          "cost": 8500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E020",
+          "slot": 3,
+          "room": "V05",
+          "team": [
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ],
+          "staff": 4,
+          "cost": 10900,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E021",
+          "slot": 4,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 22100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E022",
+          "slot": 4,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P29",
+            "P30"
+          ],
+          "staff": 5,
+          "cost": 11400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E023",
+          "slot": 4,
+          "room": "V02",
+          "team": [
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E024",
+          "slot": 4,
+          "room": "V09",
+          "team": [
+            "P37",
+            "P38",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "staff": 5,
+          "cost": 9100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E025",
+          "slot": 4,
+          "room": "V08",
+          "team": [
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 5,
+          "cost": 10100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E026",
+          "slot": 5,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E027",
+          "slot": 5,
+          "room": "V02",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P21",
+            "P22",
+            "P23"
+          ],
+          "staff": 6,
+          "cost": 13100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E028",
+          "slot": 5,
+          "room": "V06",
+          "team": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 6,
+          "cost": 9200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E029",
+          "slot": 5,
+          "room": "V07",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E030",
+          "slot": 5,
+          "room": "V10",
+          "team": [
+            "P35",
+            "P36",
+            "P37",
+            "P38",
+            "P13",
+            "P14"
+          ],
+          "staff": 6,
+          "cost": 12800,
+          "status": "Scheduled"
+        }
+      ],
+      "optimal": true,
+      "update": {
+        "kind": "speaker",
+        "at": 1,
+        "targets": [
+          "S02"
+        ],
+        "amount": null
+      },
+      "spend": 367900,
+      "incurred": 65600,
+      "committed": 302300,
+      "delta": -11300,
+      "completed": 5,
+      "retained": 29,
+      "unassigned": [
+        [
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28",
+          "P29"
+        ],
+        [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37"
+        ],
+        [
+          "P29",
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28"
+        ],
+        [
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20"
+        ]
+      ],
+      "off": [
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      ],
+      "unused": [],
+      "remaining": 132100,
+      "changes": [
+        {
+          "id": "E001",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E001",
+            "slot": 0,
+            "room": "V01",
+            "team": [
+              "P01",
+              "P02",
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08",
+              "P09"
+            ],
+            "staff": 9,
+            "cost": 21100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E001",
+            "slot": 0,
+            "room": "V01",
+            "team": [
+              "P01",
+              "P02",
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08",
+              "P09"
+            ],
+            "staff": 9,
+            "cost": 21100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E002",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E002",
+            "slot": 0,
+            "room": "V03",
+            "team": [
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11200,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E002",
+            "slot": 0,
+            "room": "V03",
+            "team": [
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11200,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E003",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E003",
+            "slot": 0,
+            "room": "V02",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 6,
+            "cost": 12300,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E003",
+            "slot": 0,
+            "room": "V02",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 6,
+            "cost": 12300,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E004",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E004",
+            "slot": 0,
+            "room": "V06",
+            "team": [
+              "P21",
+              "P22",
+              "P23",
+              "P24",
+              "P25"
+            ],
+            "staff": 5,
+            "cost": 7900,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E004",
+            "slot": 0,
+            "room": "V06",
+            "team": [
+              "P21",
+              "P22",
+              "P23",
+              "P24",
+              "P25"
+            ],
+            "staff": 5,
+            "cost": 7900,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E005",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E005",
+            "slot": 0,
+            "room": "V08",
+            "team": [
+              "P26",
+              "P27",
+              "P28",
+              "P29"
+            ],
+            "staff": 4,
+            "cost": 10600,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E005",
+            "slot": 0,
+            "room": "V08",
+            "team": [
+              "P26",
+              "P27",
+              "P28",
+              "P29"
+            ],
+            "staff": 4,
+            "cost": 10600,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E013",
+          "action": "Cancelled",
+          "reason": "Required speaker S02 withdrew. No substitute is listed.",
+          "before": {
+            "id": "E013",
+            "slot": 2,
+            "room": "V02",
+            "team": [
+              "P32",
+              "P33",
+              "P34",
+              "P35",
+              "P36",
+              "P37"
+            ],
+            "staff": 6,
+            "cost": 11300,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E013",
+            "slot": null,
+            "room": null,
+            "team": [],
+            "staff": 0,
+            "cost": 0,
+            "status": "Cancelled"
+          },
+          "delta": -11300
+        }
+      ]
+    },
+    {
+      "at": 2,
+      "budget": 500000,
+      "closed": [
+        "V03",
+        "V08"
+      ],
+      "missing": [
+        "S02"
+      ],
+      "version": 2,
+      "rows": [
+        {
+          "id": "E001",
+          "slot": 0,
+          "room": "V01",
+          "team": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Completed"
+        },
+        {
+          "id": "E002",
+          "slot": 0,
+          "room": "V03",
+          "team": [
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E003",
+          "slot": 0,
+          "room": "V02",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 6,
+          "cost": 12300,
+          "status": "Completed"
+        },
+        {
+          "id": "E004",
+          "slot": 0,
+          "room": "V06",
+          "team": [
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25"
+          ],
+          "staff": 5,
+          "cost": 7900,
+          "status": "Completed"
+        },
+        {
+          "id": "E005",
+          "slot": 0,
+          "room": "V08",
+          "team": [
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 4,
+          "cost": 10600,
+          "status": "Completed"
+        },
+        {
+          "id": "E006",
+          "slot": 1,
+          "room": "V02",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35"
+          ],
+          "staff": 6,
+          "cost": 18400,
+          "status": "Completed"
+        },
+        {
+          "id": "E007",
+          "slot": 1,
+          "room": "V03",
+          "team": [
+            "P36",
+            "P37",
+            "P38",
+            "P01",
+            "P02"
+          ],
+          "staff": 5,
+          "cost": 10700,
+          "status": "Completed"
+        },
+        {
+          "id": "E008",
+          "slot": 1,
+          "room": "V07",
+          "team": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "staff": 5,
+          "cost": 10300,
+          "status": "Completed"
+        },
+        {
+          "id": "E009",
+          "slot": 1,
+          "room": "V04",
+          "team": [
+            "P08",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "staff": 4,
+          "cost": 8100,
+          "status": "Completed"
+        },
+        {
+          "id": "E010",
+          "slot": 1,
+          "room": "V10",
+          "team": [
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Completed"
+        },
+        {
+          "id": "E011",
+          "slot": 2,
+          "room": "V01",
+          "team": [
+            "P18",
+            "P19",
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25",
+            "P26"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E012",
+          "slot": 2,
+          "room": "V09",
+          "team": [
+            "P27",
+            "P28",
+            "P29",
+            "P30",
+            "P31"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E013",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        },
+        {
+          "id": "E014",
+          "slot": 2,
+          "room": "V04",
+          "team": [
+            "P38",
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "staff": 4,
+          "cost": 7600,
+          "status": "Relocated"
+        },
+        {
+          "id": "E015",
+          "slot": 2,
+          "room": "V06",
+          "team": [
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "staff": 5,
+          "cost": 10000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E016",
+          "slot": 3,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E017",
+          "slot": 3,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11900,
+          "status": "Relocated"
+        },
+        {
+          "id": "E018",
+          "slot": 3,
+          "room": "V06",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "staff": 5,
+          "cost": 10200,
+          "status": "Relocated"
+        },
+        {
+          "id": "E019",
+          "slot": 3,
+          "room": "V07",
+          "team": [
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ],
+          "staff": 5,
+          "cost": 8500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E020",
+          "slot": 3,
+          "room": "V04",
+          "team": [
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ],
+          "staff": 4,
+          "cost": 8700,
+          "status": "Relocated"
+        },
+        {
+          "id": "E021",
+          "slot": 4,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 22100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E022",
+          "slot": 4,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P29",
+            "P30"
+          ],
+          "staff": 5,
+          "cost": 11400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E023",
+          "slot": 4,
+          "room": "V02",
+          "team": [
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E024",
+          "slot": 4,
+          "room": "V09",
+          "team": [
+            "P37",
+            "P38",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "staff": 5,
+          "cost": 9100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E025",
+          "slot": 4,
+          "room": "V06",
+          "team": [
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Relocated"
+        },
+        {
+          "id": "E026",
+          "slot": 5,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E027",
+          "slot": 5,
+          "room": "V02",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P21",
+            "P22",
+            "P23"
+          ],
+          "staff": 6,
+          "cost": 13100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E028",
+          "slot": 5,
+          "room": "V06",
+          "team": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 6,
+          "cost": 9200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E029",
+          "slot": 5,
+          "room": "V07",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E030",
+          "slot": 5,
+          "room": "V10",
+          "team": [
+            "P35",
+            "P36",
+            "P37",
+            "P38",
+            "P13",
+            "P14"
+          ],
+          "staff": 6,
+          "cost": 12800,
+          "status": "Scheduled"
+        }
+      ],
+      "optimal": true,
+      "update": {
+        "kind": "closure",
+        "at": 2,
+        "targets": [
+          "V03",
+          "V08"
+        ],
+        "amount": null
+      },
+      "spend": 362300,
+      "incurred": 124400,
+      "committed": 237900,
+      "delta": -5600,
+      "completed": 10,
+      "retained": 29,
+      "unassigned": [
+        [
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28",
+          "P29"
+        ],
+        [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37"
+        ],
+        [
+          "P29",
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28"
+        ],
+        [
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20"
+        ]
+      ],
+      "off": [
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      ],
+      "unused": [],
+      "remaining": 137700,
+      "changes": [
+        {
+          "id": "E006",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E006",
+            "slot": 1,
+            "room": "V02",
+            "team": [
+              "P30",
+              "P31",
+              "P32",
+              "P33",
+              "P34",
+              "P35"
+            ],
+            "staff": 6,
+            "cost": 18400,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E006",
+            "slot": 1,
+            "room": "V02",
+            "team": [
+              "P30",
+              "P31",
+              "P32",
+              "P33",
+              "P34",
+              "P35"
+            ],
+            "staff": 6,
+            "cost": 18400,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E007",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E007",
+            "slot": 1,
+            "room": "V03",
+            "team": [
+              "P36",
+              "P37",
+              "P38",
+              "P01",
+              "P02"
+            ],
+            "staff": 5,
+            "cost": 10700,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E007",
+            "slot": 1,
+            "room": "V03",
+            "team": [
+              "P36",
+              "P37",
+              "P38",
+              "P01",
+              "P02"
+            ],
+            "staff": 5,
+            "cost": 10700,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E008",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E008",
+            "slot": 1,
+            "room": "V07",
+            "team": [
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07"
+            ],
+            "staff": 5,
+            "cost": 10300,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E008",
+            "slot": 1,
+            "room": "V07",
+            "team": [
+              "P03",
+              "P04",
+              "P05",
+              "P06",
+              "P07"
+            ],
+            "staff": 5,
+            "cost": 10300,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E009",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E009",
+            "slot": 1,
+            "room": "V04",
+            "team": [
+              "P08",
+              "P09",
+              "P10",
+              "P11"
+            ],
+            "staff": 4,
+            "cost": 8100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E009",
+            "slot": 1,
+            "room": "V04",
+            "team": [
+              "P08",
+              "P09",
+              "P10",
+              "P11"
+            ],
+            "staff": 4,
+            "cost": 8100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E010",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E010",
+            "slot": 1,
+            "room": "V10",
+            "team": [
+              "P12",
+              "P13",
+              "P14",
+              "P15",
+              "P16",
+              "P17"
+            ],
+            "staff": 6,
+            "cost": 11800,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E010",
+            "slot": 1,
+            "room": "V10",
+            "team": [
+              "P12",
+              "P13",
+              "P14",
+              "P15",
+              "P16",
+              "P17"
+            ],
+            "staff": 6,
+            "cost": 11800,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E014",
+          "action": "Relocated",
+          "reason": "Arts Pavilion closed. Studio East at 11:00 fits 115 in 120 seats with 4 volunteers.",
+          "before": {
+            "id": "E014",
+            "slot": 2,
+            "room": "V08",
+            "team": [
+              "P38",
+              "P01",
+              "P02",
+              "P03"
+            ],
+            "staff": 4,
+            "cost": 9500,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E014",
+            "slot": 2,
+            "room": "V04",
+            "team": [
+              "P38",
+              "P01",
+              "P02",
+              "P03"
+            ],
+            "staff": 4,
+            "cost": 7600,
+            "status": "Relocated"
+          },
+          "delta": -1900
+        },
+        {
+          "id": "E017",
+          "action": "Relocated",
+          "reason": "Maker Lab closed. Innovation Hub at 13:00 fits 200 in 220 seats with 5 volunteers. Studio East has only 120 seats.",
+          "before": {
+            "id": "E017",
+            "slot": 3,
+            "room": "V03",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11200,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E017",
+            "slot": 3,
+            "room": "V05",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11900,
+            "status": "Relocated"
+          },
+          "delta": 700
+        },
+        {
+          "id": "E018",
+          "action": "Relocated",
+          "reason": "Arts Pavilion closed. Courtyard at 13:00 fits 270 in 400 seats with 5 volunteers.",
+          "before": {
+            "id": "E018",
+            "slot": 3,
+            "room": "V08",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19"
+            ],
+            "staff": 5,
+            "cost": 11300,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E018",
+            "slot": 3,
+            "room": "V06",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19"
+            ],
+            "staff": 5,
+            "cost": 10200,
+            "status": "Relocated"
+          },
+          "delta": -1100
+        },
+        {
+          "id": "E020",
+          "action": "Relocated",
+          "reason": "Innovation Hub is allocated to E017 in that block. Studio East at 13:00 fits 105 in 120 seats with 4 volunteers.",
+          "before": {
+            "id": "E020",
+            "slot": 3,
+            "room": "V05",
+            "team": [
+              "P25",
+              "P26",
+              "P27",
+              "P28"
+            ],
+            "staff": 4,
+            "cost": 10900,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E020",
+            "slot": 3,
+            "room": "V04",
+            "team": [
+              "P25",
+              "P26",
+              "P27",
+              "P28"
+            ],
+            "staff": 4,
+            "cost": 8700,
+            "status": "Relocated"
+          },
+          "delta": -2200
+        },
+        {
+          "id": "E025",
+          "action": "Relocated",
+          "reason": "Arts Pavilion closed. Courtyard at 14:00 fits 210 in 400 seats with 5 volunteers. Studio East has only 120 seats.",
+          "before": {
+            "id": "E025",
+            "slot": 4,
+            "room": "V08",
+            "team": [
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 5,
+            "cost": 10100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E025",
+            "slot": 4,
+            "room": "V06",
+            "team": [
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 5,
+            "cost": 9000,
+            "status": "Relocated"
+          },
+          "delta": -1100
+        }
+      ]
+    },
+    {
+      "at": 3,
+      "budget": 350000,
+      "closed": [
+        "V03",
+        "V08"
+      ],
+      "missing": [
+        "S02"
+      ],
+      "version": 3,
+      "rows": [
+        {
+          "id": "E001",
+          "slot": 0,
+          "room": "V01",
+          "team": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Completed"
+        },
+        {
+          "id": "E002",
+          "slot": 0,
+          "room": "V03",
+          "team": [
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E003",
+          "slot": 0,
+          "room": "V02",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 6,
+          "cost": 12300,
+          "status": "Completed"
+        },
+        {
+          "id": "E004",
+          "slot": 0,
+          "room": "V06",
+          "team": [
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25"
+          ],
+          "staff": 5,
+          "cost": 7900,
+          "status": "Completed"
+        },
+        {
+          "id": "E005",
+          "slot": 0,
+          "room": "V08",
+          "team": [
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 4,
+          "cost": 10600,
+          "status": "Completed"
+        },
+        {
+          "id": "E006",
+          "slot": 1,
+          "room": "V02",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35"
+          ],
+          "staff": 6,
+          "cost": 18400,
+          "status": "Completed"
+        },
+        {
+          "id": "E007",
+          "slot": 1,
+          "room": "V03",
+          "team": [
+            "P36",
+            "P37",
+            "P38",
+            "P01",
+            "P02"
+          ],
+          "staff": 5,
+          "cost": 10700,
+          "status": "Completed"
+        },
+        {
+          "id": "E008",
+          "slot": 1,
+          "room": "V07",
+          "team": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "staff": 5,
+          "cost": 10300,
+          "status": "Completed"
+        },
+        {
+          "id": "E009",
+          "slot": 1,
+          "room": "V04",
+          "team": [
+            "P08",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "staff": 4,
+          "cost": 8100,
+          "status": "Completed"
+        },
+        {
+          "id": "E010",
+          "slot": 1,
+          "room": "V10",
+          "team": [
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Completed"
+        },
+        {
+          "id": "E011",
+          "slot": 2,
+          "room": "V01",
+          "team": [
+            "P18",
+            "P19",
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25",
+            "P26"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Completed"
+        },
+        {
+          "id": "E012",
+          "slot": 2,
+          "room": "V09",
+          "team": [
+            "P27",
+            "P28",
+            "P29",
+            "P30",
+            "P31"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E013",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        },
+        {
+          "id": "E014",
+          "slot": 2,
+          "room": "V04",
+          "team": [
+            "P38",
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "staff": 4,
+          "cost": 7600,
+          "status": "Completed"
+        },
+        {
+          "id": "E015",
+          "slot": 2,
+          "room": "V06",
+          "team": [
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "staff": 5,
+          "cost": 10000,
+          "status": "Completed"
+        },
+        {
+          "id": "E016",
+          "slot": 3,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E017",
+          "slot": 3,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11900,
+          "status": "Relocated"
+        },
+        {
+          "id": "E018",
+          "slot": 3,
+          "room": "V06",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "staff": 5,
+          "cost": 10200,
+          "status": "Relocated"
+        },
+        {
+          "id": "E019",
+          "slot": 3,
+          "room": "V07",
+          "team": [
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ],
+          "staff": 5,
+          "cost": 8500,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E020",
+          "slot": 3,
+          "room": "V04",
+          "team": [
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ],
+          "staff": 4,
+          "cost": 8700,
+          "status": "Relocated"
+        },
+        {
+          "id": "E021",
+          "slot": 4,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 22100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E022",
+          "slot": 4,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P29",
+            "P30"
+          ],
+          "staff": 5,
+          "cost": 11400,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E023",
+          "slot": 4,
+          "room": "V02",
+          "team": [
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E024",
+          "slot": 4,
+          "room": "V09",
+          "team": [
+            "P37",
+            "P38",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "staff": 5,
+          "cost": 9100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E025",
+          "slot": 4,
+          "room": "V06",
+          "team": [
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Relocated"
+        },
+        {
+          "id": "E026",
+          "slot": 5,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E027",
+          "slot": 5,
+          "room": "V02",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P21",
+            "P22",
+            "P23"
+          ],
+          "staff": 6,
+          "cost": 13100,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E028",
+          "slot": 5,
+          "room": "V06",
+          "team": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 6,
+          "cost": 9200,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E029",
+          "slot": 5,
+          "room": "V07",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Scheduled"
+        },
+        {
+          "id": "E030",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        }
+      ],
+      "optimal": true,
+      "update": {
+        "kind": "budget",
+        "at": 3,
+        "targets": [],
+        "amount": 350000
+      },
+      "spend": 349500,
+      "incurred": 174300,
+      "committed": 175200,
+      "delta": -12800,
+      "completed": 14,
+      "retained": 28,
+      "unassigned": [
+        [
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28",
+          "P29"
+        ],
+        [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37"
+        ],
+        [
+          "P29",
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28"
+        ],
+        [
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ]
+      ],
+      "off": [
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      ],
+      "unused": [],
+      "remaining": 500,
+      "changes": [
+        {
+          "id": "E011",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E011",
+            "slot": 2,
+            "room": "V01",
+            "team": [
+              "P18",
+              "P19",
+              "P20",
+              "P21",
+              "P22",
+              "P23",
+              "P24",
+              "P25",
+              "P26"
+            ],
+            "staff": 9,
+            "cost": 21600,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E011",
+            "slot": 2,
+            "room": "V01",
+            "team": [
+              "P18",
+              "P19",
+              "P20",
+              "P21",
+              "P22",
+              "P23",
+              "P24",
+              "P25",
+              "P26"
+            ],
+            "staff": 9,
+            "cost": 21600,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E012",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E012",
+            "slot": 2,
+            "room": "V09",
+            "team": [
+              "P27",
+              "P28",
+              "P29",
+              "P30",
+              "P31"
+            ],
+            "staff": 5,
+            "cost": 11200,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E012",
+            "slot": 2,
+            "room": "V09",
+            "team": [
+              "P27",
+              "P28",
+              "P29",
+              "P30",
+              "P31"
+            ],
+            "staff": 5,
+            "cost": 11200,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E014",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E014",
+            "slot": 2,
+            "room": "V04",
+            "team": [
+              "P38",
+              "P01",
+              "P02",
+              "P03"
+            ],
+            "staff": 4,
+            "cost": 7600,
+            "status": "Relocated"
+          },
+          "after": {
+            "id": "E014",
+            "slot": 2,
+            "room": "V04",
+            "team": [
+              "P38",
+              "P01",
+              "P02",
+              "P03"
+            ],
+            "staff": 4,
+            "cost": 7600,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E015",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E015",
+            "slot": 2,
+            "room": "V06",
+            "team": [
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08"
+            ],
+            "staff": 5,
+            "cost": 10000,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E015",
+            "slot": 2,
+            "room": "V06",
+            "team": [
+              "P04",
+              "P05",
+              "P06",
+              "P07",
+              "P08"
+            ],
+            "staff": 5,
+            "cost": 10000,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E030",
+          "action": "Cancelled",
+          "reason": "Budget reduced to ₹350,000. Priority 1/5. Options against the retained plan include 1 occupied, 1 over budget.",
+          "before": {
+            "id": "E030",
+            "slot": 5,
+            "room": "V10",
+            "team": [
+              "P35",
+              "P36",
+              "P37",
+              "P38",
+              "P13",
+              "P14"
+            ],
+            "staff": 6,
+            "cost": 12800,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E030",
+            "slot": null,
+            "room": null,
+            "team": [],
+            "staff": 0,
+            "cost": 0,
+            "status": "Cancelled"
+          },
+          "delta": -12800
+        }
+      ]
+    },
+    {
+      "at": 6,
+      "budget": 350000,
+      "closed": [
+        "V03",
+        "V08"
+      ],
+      "missing": [
+        "S02"
+      ],
+      "version": 4,
+      "rows": [
+        {
+          "id": "E001",
+          "slot": 0,
+          "room": "V01",
+          "team": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Completed"
+        },
+        {
+          "id": "E002",
+          "slot": 0,
+          "room": "V03",
+          "team": [
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E003",
+          "slot": 0,
+          "room": "V02",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 6,
+          "cost": 12300,
+          "status": "Completed"
+        },
+        {
+          "id": "E004",
+          "slot": 0,
+          "room": "V06",
+          "team": [
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25"
+          ],
+          "staff": 5,
+          "cost": 7900,
+          "status": "Completed"
+        },
+        {
+          "id": "E005",
+          "slot": 0,
+          "room": "V08",
+          "team": [
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 4,
+          "cost": 10600,
+          "status": "Completed"
+        },
+        {
+          "id": "E006",
+          "slot": 1,
+          "room": "V02",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35"
+          ],
+          "staff": 6,
+          "cost": 18400,
+          "status": "Completed"
+        },
+        {
+          "id": "E007",
+          "slot": 1,
+          "room": "V03",
+          "team": [
+            "P36",
+            "P37",
+            "P38",
+            "P01",
+            "P02"
+          ],
+          "staff": 5,
+          "cost": 10700,
+          "status": "Completed"
+        },
+        {
+          "id": "E008",
+          "slot": 1,
+          "room": "V07",
+          "team": [
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "staff": 5,
+          "cost": 10300,
+          "status": "Completed"
+        },
+        {
+          "id": "E009",
+          "slot": 1,
+          "room": "V04",
+          "team": [
+            "P08",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "staff": 4,
+          "cost": 8100,
+          "status": "Completed"
+        },
+        {
+          "id": "E010",
+          "slot": 1,
+          "room": "V10",
+          "team": [
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Completed"
+        },
+        {
+          "id": "E011",
+          "slot": 2,
+          "room": "V01",
+          "team": [
+            "P18",
+            "P19",
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24",
+            "P25",
+            "P26"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Completed"
+        },
+        {
+          "id": "E012",
+          "slot": 2,
+          "room": "V09",
+          "team": [
+            "P27",
+            "P28",
+            "P29",
+            "P30",
+            "P31"
+          ],
+          "staff": 5,
+          "cost": 11200,
+          "status": "Completed"
+        },
+        {
+          "id": "E013",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        },
+        {
+          "id": "E014",
+          "slot": 2,
+          "room": "V04",
+          "team": [
+            "P38",
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "staff": 4,
+          "cost": 7600,
+          "status": "Completed"
+        },
+        {
+          "id": "E015",
+          "slot": 2,
+          "room": "V06",
+          "team": [
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "staff": 5,
+          "cost": 10000,
+          "status": "Completed"
+        },
+        {
+          "id": "E016",
+          "slot": 3,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21100,
+          "status": "Completed"
+        },
+        {
+          "id": "E017",
+          "slot": 3,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P13",
+            "P14"
+          ],
+          "staff": 5,
+          "cost": 11900,
+          "status": "Completed"
+        },
+        {
+          "id": "E018",
+          "slot": 3,
+          "room": "V06",
+          "team": [
+            "P15",
+            "P16",
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "staff": 5,
+          "cost": 10200,
+          "status": "Completed"
+        },
+        {
+          "id": "E019",
+          "slot": 3,
+          "room": "V07",
+          "team": [
+            "P20",
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ],
+          "staff": 5,
+          "cost": 8500,
+          "status": "Completed"
+        },
+        {
+          "id": "E020",
+          "slot": 3,
+          "room": "V04",
+          "team": [
+            "P25",
+            "P26",
+            "P27",
+            "P28"
+          ],
+          "staff": 4,
+          "cost": 8700,
+          "status": "Completed"
+        },
+        {
+          "id": "E021",
+          "slot": 4,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 22100,
+          "status": "Completed"
+        },
+        {
+          "id": "E022",
+          "slot": 4,
+          "room": "V05",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P29",
+            "P30"
+          ],
+          "staff": 5,
+          "cost": 11400,
+          "status": "Completed"
+        },
+        {
+          "id": "E023",
+          "slot": 4,
+          "room": "V02",
+          "team": [
+            "P31",
+            "P32",
+            "P33",
+            "P34",
+            "P35",
+            "P36"
+          ],
+          "staff": 6,
+          "cost": 11800,
+          "status": "Completed"
+        },
+        {
+          "id": "E024",
+          "slot": 4,
+          "room": "V09",
+          "team": [
+            "P37",
+            "P38",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "staff": 5,
+          "cost": 9100,
+          "status": "Completed"
+        },
+        {
+          "id": "E025",
+          "slot": 4,
+          "room": "V06",
+          "team": [
+            "P16",
+            "P17",
+            "P18",
+            "P19",
+            "P20"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Completed"
+        },
+        {
+          "id": "E026",
+          "slot": 5,
+          "room": "V01",
+          "team": [
+            "P39",
+            "P40",
+            "P41",
+            "P42",
+            "P43",
+            "P44",
+            "P45",
+            "P46",
+            "P47"
+          ],
+          "staff": 9,
+          "cost": 21600,
+          "status": "Completed"
+        },
+        {
+          "id": "E027",
+          "slot": 5,
+          "room": "V02",
+          "team": [
+            "P48",
+            "P49",
+            "P50",
+            "P21",
+            "P22",
+            "P23"
+          ],
+          "staff": 6,
+          "cost": 13100,
+          "status": "Completed"
+        },
+        {
+          "id": "E028",
+          "slot": 5,
+          "room": "V06",
+          "team": [
+            "P24",
+            "P25",
+            "P26",
+            "P27",
+            "P28",
+            "P29"
+          ],
+          "staff": 6,
+          "cost": 9200,
+          "status": "Completed"
+        },
+        {
+          "id": "E029",
+          "slot": 5,
+          "room": "V07",
+          "team": [
+            "P30",
+            "P31",
+            "P32",
+            "P33",
+            "P34"
+          ],
+          "staff": 5,
+          "cost": 9000,
+          "status": "Completed"
+        },
+        {
+          "id": "E030",
+          "slot": null,
+          "room": null,
+          "team": [],
+          "staff": 0,
+          "cost": 0,
+          "status": "Cancelled"
+        }
+      ],
+      "optimal": true,
+      "update": {
+        "kind": "advance",
+        "at": 6,
+        "targets": [],
+        "amount": null
+      },
+      "spend": 349500,
+      "incurred": 349500,
+      "committed": 0,
+      "delta": 0,
+      "completed": 28,
+      "retained": 28,
+      "unassigned": [
+        [
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28",
+          "P29"
+        ],
+        [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37"
+        ],
+        [
+          "P29",
+          "P30",
+          "P31",
+          "P32",
+          "P33",
+          "P34",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ],
+        [
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P26",
+          "P27",
+          "P28"
+        ],
+        [
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20",
+          "P35",
+          "P36",
+          "P37",
+          "P38"
+        ]
+      ],
+      "off": [
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P39",
+          "P40",
+          "P41",
+          "P42",
+          "P43",
+          "P44",
+          "P45",
+          "P46",
+          "P47",
+          "P48",
+          "P49",
+          "P50"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      ],
+      "unused": [],
+      "remaining": 500,
+      "changes": [
+        {
+          "id": "E016",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E016",
+            "slot": 3,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 21100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E016",
+            "slot": 3,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 21100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E017",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E017",
+            "slot": 3,
+            "room": "V05",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11900,
+            "status": "Relocated"
+          },
+          "after": {
+            "id": "E017",
+            "slot": 3,
+            "room": "V05",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P13",
+              "P14"
+            ],
+            "staff": 5,
+            "cost": 11900,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E018",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E018",
+            "slot": 3,
+            "room": "V06",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19"
+            ],
+            "staff": 5,
+            "cost": 10200,
+            "status": "Relocated"
+          },
+          "after": {
+            "id": "E018",
+            "slot": 3,
+            "room": "V06",
+            "team": [
+              "P15",
+              "P16",
+              "P17",
+              "P18",
+              "P19"
+            ],
+            "staff": 5,
+            "cost": 10200,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E019",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E019",
+            "slot": 3,
+            "room": "V07",
+            "team": [
+              "P20",
+              "P21",
+              "P22",
+              "P23",
+              "P24"
+            ],
+            "staff": 5,
+            "cost": 8500,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E019",
+            "slot": 3,
+            "room": "V07",
+            "team": [
+              "P20",
+              "P21",
+              "P22",
+              "P23",
+              "P24"
+            ],
+            "staff": 5,
+            "cost": 8500,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E020",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E020",
+            "slot": 3,
+            "room": "V04",
+            "team": [
+              "P25",
+              "P26",
+              "P27",
+              "P28"
+            ],
+            "staff": 4,
+            "cost": 8700,
+            "status": "Relocated"
+          },
+          "after": {
+            "id": "E020",
+            "slot": 3,
+            "room": "V04",
+            "team": [
+              "P25",
+              "P26",
+              "P27",
+              "P28"
+            ],
+            "staff": 4,
+            "cost": 8700,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E021",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E021",
+            "slot": 4,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 22100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E021",
+            "slot": 4,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 22100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E022",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E022",
+            "slot": 4,
+            "room": "V05",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P29",
+              "P30"
+            ],
+            "staff": 5,
+            "cost": 11400,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E022",
+            "slot": 4,
+            "room": "V05",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P29",
+              "P30"
+            ],
+            "staff": 5,
+            "cost": 11400,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E023",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E023",
+            "slot": 4,
+            "room": "V02",
+            "team": [
+              "P31",
+              "P32",
+              "P33",
+              "P34",
+              "P35",
+              "P36"
+            ],
+            "staff": 6,
+            "cost": 11800,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E023",
+            "slot": 4,
+            "room": "V02",
+            "team": [
+              "P31",
+              "P32",
+              "P33",
+              "P34",
+              "P35",
+              "P36"
+            ],
+            "staff": 6,
+            "cost": 11800,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E024",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E024",
+            "slot": 4,
+            "room": "V09",
+            "team": [
+              "P37",
+              "P38",
+              "P13",
+              "P14",
+              "P15"
+            ],
+            "staff": 5,
+            "cost": 9100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E024",
+            "slot": 4,
+            "room": "V09",
+            "team": [
+              "P37",
+              "P38",
+              "P13",
+              "P14",
+              "P15"
+            ],
+            "staff": 5,
+            "cost": 9100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E025",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E025",
+            "slot": 4,
+            "room": "V06",
+            "team": [
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 5,
+            "cost": 9000,
+            "status": "Relocated"
+          },
+          "after": {
+            "id": "E025",
+            "slot": 4,
+            "room": "V06",
+            "team": [
+              "P16",
+              "P17",
+              "P18",
+              "P19",
+              "P20"
+            ],
+            "staff": 5,
+            "cost": 9000,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E026",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E026",
+            "slot": 5,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 21600,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E026",
+            "slot": 5,
+            "room": "V01",
+            "team": [
+              "P39",
+              "P40",
+              "P41",
+              "P42",
+              "P43",
+              "P44",
+              "P45",
+              "P46",
+              "P47"
+            ],
+            "staff": 9,
+            "cost": 21600,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E027",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E027",
+            "slot": 5,
+            "room": "V02",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P21",
+              "P22",
+              "P23"
+            ],
+            "staff": 6,
+            "cost": 13100,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E027",
+            "slot": 5,
+            "room": "V02",
+            "team": [
+              "P48",
+              "P49",
+              "P50",
+              "P21",
+              "P22",
+              "P23"
+            ],
+            "staff": 6,
+            "cost": 13100,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E028",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E028",
+            "slot": 5,
+            "room": "V06",
+            "team": [
+              "P24",
+              "P25",
+              "P26",
+              "P27",
+              "P28",
+              "P29"
+            ],
+            "staff": 6,
+            "cost": 9200,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E028",
+            "slot": 5,
+            "room": "V06",
+            "team": [
+              "P24",
+              "P25",
+              "P26",
+              "P27",
+              "P28",
+              "P29"
+            ],
+            "staff": 6,
+            "cost": 9200,
+            "status": "Completed"
+          },
+          "delta": 0
+        },
+        {
+          "id": "E029",
+          "action": "Completed",
+          "reason": "The block ended. Assignment and spending are locked.",
+          "before": {
+            "id": "E029",
+            "slot": 5,
+            "room": "V07",
+            "team": [
+              "P30",
+              "P31",
+              "P32",
+              "P33",
+              "P34"
+            ],
+            "staff": 5,
+            "cost": 9000,
+            "status": "Scheduled"
+          },
+          "after": {
+            "id": "E029",
+            "slot": 5,
+            "room": "V07",
+            "team": [
+              "P30",
+              "P31",
+              "P32",
+              "P33",
+              "P34"
+            ],
+            "staff": 5,
+            "cost": 9000,
+            "status": "Completed"
+          },
+          "delta": 0
+        }
+      ]
+    }
+  ]
+}
