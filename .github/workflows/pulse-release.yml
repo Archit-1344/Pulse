@@ -1,0 +1,30 @@
+name: Publish Pulse OS v2.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pulse-release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Archit-1344/Pulse' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish the submission files once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if gh release view v2.0.0 >/dev/null 2>&1; then
+            echo 'Release already exists. Leaving it unchanged.'
+            exit 0
+          fi
+          gh release create v2.0.0 --target "$GITHUB_SHA" \
+            --title "Pulse OS v2.0.0 · The Crisis Manager" --notes-file RELEASE.md \
+            Festival-Replay.html PROMPTS.md docs/Pulse-Demo.mp4 docs/Pulse-Demo.srt \
+            docs/Pulse-OS.pptx docs/Pulse-AI-Use.docx docs/Pulse-PRD.docx docs/Pulse-Workflow.docx
