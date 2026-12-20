@@ -2,6 +2,12 @@
 
 A college festival planner with a student portal, an organiser console, two scheduling modes and a pop-up assistant named Nova.
 
+## Live demo
+
+**[Launch Pulse OS on Render](https://pulse-crisis-manager.onrender.com)** · [Download all submission materials (v2.0.0)](https://github.com/Archit-1344/Pulse/releases/tag/v2.0.0) · [AI usage log](PROMPTS.md)
+
+No sign-in or organiser key is required for the public sandbox. Select **Organiser** to try Normal and Emergency modes. The hosted edition uses fictional data, recorded reference plans and local Nova commands; the full Python solver and optional generative AI integration run locally.
+
 ## Demo and project documents
 
 [Watch or download the three-minute demo](https://github.com/Archit-1344/Pulse/raw/refs/heads/main/docs/Pulse-Demo.mp4) · [English captions](docs/Pulse-Demo.srt) · [Seven-slide PowerPoint with speaker notes](docs/Pulse-OS.pptx)
