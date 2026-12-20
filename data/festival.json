@@ -1,0 +1,1207 @@
+{
+  "name": "Pulse Fest",
+  "budget": 500000,
+  "attendees": 5000,
+  "minutes": 60,
+  "slots": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "13:00",
+    "14:00",
+    "15:00"
+  ],
+  "venues": [
+    {
+      "id": "V01",
+      "name": "Main Arena",
+      "capacity": 2200,
+      "cost": 7500,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "stage"
+      ]
+    },
+    {
+      "id": "V02",
+      "name": "Senate Hall",
+      "capacity": 700,
+      "cost": 3800,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "screen",
+        "mic"
+      ]
+    },
+    {
+      "id": "V03",
+      "name": "Maker Lab",
+      "capacity": 240,
+      "cost": 2400,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "lab",
+        "screen"
+      ]
+    },
+    {
+      "id": "V04",
+      "name": "Studio East",
+      "capacity": 120,
+      "cost": 900,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "lab",
+        "art"
+      ]
+    },
+    {
+      "id": "V05",
+      "name": "Innovation Hub",
+      "capacity": 220,
+      "cost": 3100,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "lab",
+        "screen"
+      ]
+    },
+    {
+      "id": "V06",
+      "name": "Courtyard",
+      "capacity": 400,
+      "cost": 1700,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "mic",
+        "art"
+      ]
+    },
+    {
+      "id": "V07",
+      "name": "Black Box",
+      "capacity": 320,
+      "cost": 2300,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "mic",
+        "screen"
+      ]
+    },
+    {
+      "id": "V08",
+      "name": "Arts Pavilion",
+      "capacity": 450,
+      "cost": 2800,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "art",
+        "mic"
+      ]
+    },
+    {
+      "id": "V09",
+      "name": "Lecture Hall",
+      "capacity": 350,
+      "cost": 1900,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "screen",
+        "mic"
+      ]
+    },
+    {
+      "id": "V10",
+      "name": "West Lawn",
+      "capacity": 950,
+      "cost": 4500,
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "equipment": [
+        "stage",
+        "mic"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "E001",
+      "name": "Opening ceremony",
+      "preferred": "V01",
+      "attendance": 1800,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 5,
+      "staff": 9,
+      "cost": 13600,
+      "deposit": 500,
+      "slots": [
+        0
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E002",
+      "name": "Design sprint",
+      "preferred": "V03",
+      "attendance": 160,
+      "equipment": [
+        "lab"
+      ],
+      "priority": 4,
+      "staff": 5,
+      "cost": 8800,
+      "deposit": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E003",
+      "name": "Campus quiz",
+      "preferred": "V02",
+      "attendance": 420,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 3,
+      "staff": 6,
+      "cost": 8500,
+      "deposit": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E004",
+      "name": "Street theatre",
+      "preferred": "V06",
+      "attendance": 280,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 2,
+      "staff": 5,
+      "cost": 6200,
+      "deposit": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E005",
+      "name": "Lens walk",
+      "preferred": "V08",
+      "attendance": 95,
+      "equipment": [
+        "art"
+      ],
+      "priority": 1,
+      "staff": 4,
+      "cost": 7800,
+      "deposit": 0,
+      "slots": [
+        0,
+        1
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E006",
+      "name": "Founders forum",
+      "preferred": "V02",
+      "attendance": 530,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 5,
+      "staff": 6,
+      "cost": 14600,
+      "deposit": 500,
+      "slots": [
+        1
+      ],
+      "speaker": "S01"
+    },
+    {
+      "id": "E007",
+      "name": "Robotics lab",
+      "preferred": "V03",
+      "attendance": 180,
+      "equipment": [
+        "lab"
+      ],
+      "priority": 4,
+      "staff": 5,
+      "cost": 8300,
+      "deposit": 0,
+      "slots": [
+        1,
+        2
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E008",
+      "name": "Poetry slam",
+      "preferred": "V07",
+      "attendance": 210,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 3,
+      "staff": 5,
+      "cost": 8000,
+      "deposit": 0,
+      "slots": [
+        1,
+        2
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E009",
+      "name": "Clay studio",
+      "preferred": "V04",
+      "attendance": 100,
+      "equipment": [
+        "art"
+      ],
+      "priority": 2,
+      "staff": 4,
+      "cost": 7200,
+      "deposit": 0,
+      "slots": [
+        1,
+        2
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E010",
+      "name": "Beatbox battle",
+      "preferred": "V10",
+      "attendance": 610,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 1,
+      "staff": 6,
+      "cost": 7300,
+      "deposit": 0,
+      "slots": [
+        1,
+        2
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E011",
+      "name": "Indie showcase",
+      "preferred": "V01",
+      "attendance": 1500,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 5,
+      "staff": 9,
+      "cost": 14100,
+      "deposit": 500,
+      "slots": [
+        2
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E012",
+      "name": "Product teardown",
+      "preferred": "V09",
+      "attendance": 300,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 4,
+      "staff": 5,
+      "cost": 9300,
+      "deposit": 0,
+      "slots": [
+        2,
+        3
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E013",
+      "name": "Debate finals",
+      "preferred": "V02",
+      "attendance": 480,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 3,
+      "staff": 6,
+      "cost": 7500,
+      "deposit": 0,
+      "slots": [
+        2,
+        3
+      ],
+      "speaker": "S02"
+    },
+    {
+      "id": "E014",
+      "name": "Printmaking",
+      "preferred": "V08",
+      "attendance": 115,
+      "equipment": [
+        "art"
+      ],
+      "priority": 2,
+      "staff": 4,
+      "cost": 6700,
+      "deposit": 0,
+      "slots": [
+        2,
+        3
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E015",
+      "name": "Acoustic hour",
+      "preferred": "V06",
+      "attendance": 280,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 1,
+      "staff": 5,
+      "cost": 8300,
+      "deposit": 0,
+      "slots": [
+        2,
+        3
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E016",
+      "name": "Dance showdown",
+      "preferred": "V01",
+      "attendance": 1550,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 5,
+      "staff": 9,
+      "cost": 13600,
+      "deposit": 500,
+      "slots": [
+        3
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E017",
+      "name": "AI workshop",
+      "preferred": "V03",
+      "attendance": 200,
+      "equipment": [
+        "lab"
+      ],
+      "priority": 4,
+      "staff": 5,
+      "cost": 8800,
+      "deposit": 0,
+      "slots": [
+        3,
+        4
+      ],
+      "speaker": "S03"
+    },
+    {
+      "id": "E018",
+      "name": "Open mic",
+      "preferred": "V08",
+      "attendance": 270,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 3,
+      "staff": 5,
+      "cost": 8500,
+      "deposit": 0,
+      "slots": [
+        3,
+        4
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E019",
+      "name": "Film screening",
+      "preferred": "V07",
+      "attendance": 250,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 2,
+      "staff": 5,
+      "cost": 6200,
+      "deposit": 0,
+      "slots": [
+        3,
+        4
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E020",
+      "name": "Code relay",
+      "preferred": "V05",
+      "attendance": 105,
+      "equipment": [
+        "lab"
+      ],
+      "priority": 1,
+      "staff": 4,
+      "cost": 7800,
+      "deposit": 0,
+      "slots": [
+        3,
+        4
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E021",
+      "name": "Battle of bands",
+      "preferred": "V01",
+      "attendance": 1800,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 5,
+      "staff": 9,
+      "cost": 14600,
+      "deposit": 500,
+      "slots": [
+        4
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E022",
+      "name": "Creative coding",
+      "preferred": "V05",
+      "attendance": 195,
+      "equipment": [
+        "lab"
+      ],
+      "priority": 4,
+      "staff": 5,
+      "cost": 8300,
+      "deposit": 0,
+      "slots": [
+        4,
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E023",
+      "name": "Model UN",
+      "preferred": "V02",
+      "attendance": 540,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 3,
+      "staff": 6,
+      "cost": 8000,
+      "deposit": 0,
+      "slots": [
+        4,
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E024",
+      "name": "Food stories",
+      "preferred": "V09",
+      "attendance": 230,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 2,
+      "staff": 5,
+      "cost": 7200,
+      "deposit": 0,
+      "slots": [
+        4,
+        5
+      ],
+      "speaker": "S04"
+    },
+    {
+      "id": "E025",
+      "name": "Mural jam",
+      "preferred": "V08",
+      "attendance": 210,
+      "equipment": [
+        "art"
+      ],
+      "priority": 1,
+      "staff": 5,
+      "cost": 7300,
+      "deposit": 0,
+      "slots": [
+        4,
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E026",
+      "name": "Closing concert",
+      "preferred": "V01",
+      "attendance": 2100,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 5,
+      "staff": 9,
+      "cost": 14100,
+      "deposit": 500,
+      "slots": [
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E027",
+      "name": "Awards night",
+      "preferred": "V02",
+      "attendance": 650,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 4,
+      "staff": 6,
+      "cost": 9300,
+      "deposit": 0,
+      "slots": [
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E028",
+      "name": "Improv jam",
+      "preferred": "V06",
+      "attendance": 310,
+      "equipment": [
+        "mic"
+      ],
+      "priority": 3,
+      "staff": 6,
+      "cost": 7500,
+      "deposit": 0,
+      "slots": [
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E029",
+      "name": "Short film awards",
+      "preferred": "V07",
+      "attendance": 290,
+      "equipment": [
+        "screen"
+      ],
+      "priority": 2,
+      "staff": 5,
+      "cost": 6700,
+      "deposit": 0,
+      "slots": [
+        5
+      ],
+      "speaker": null
+    },
+    {
+      "id": "E030",
+      "name": "Choral showcase",
+      "preferred": "V10",
+      "attendance": 650,
+      "equipment": [
+        "stage"
+      ],
+      "priority": 1,
+      "staff": 6,
+      "cost": 8300,
+      "deposit": 0,
+      "slots": [
+        5
+      ],
+      "speaker": null
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "P01",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P02",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P03",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P04",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P05",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P06",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P07",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P08",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P09",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P10",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P11",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P12",
+      "slots": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P13",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P14",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P15",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P16",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P17",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P18",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P19",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P20",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P21",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P22",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P23",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P24",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P25",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P26",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P27",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P28",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P29",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P30",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P31",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P32",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P33",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P34",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P35",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P36",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P37",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P38",
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P39",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P40",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P41",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P42",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P43",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P44",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P45",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P46",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P47",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P48",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P49",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P50",
+      "slots": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

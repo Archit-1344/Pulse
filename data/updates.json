@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "speaker",
+    "at": 1,
+    "targets": [
+      "S02"
+    ]
+  },
+  {
+    "kind": "closure",
+    "at": 2,
+    "targets": [
+      "V03",
+      "V08"
+    ]
+  },
+  {
+    "kind": "budget",
+    "at": 3,
+    "amount": 350000
+  },
+  {
+    "kind": "advance",
+    "at": 6
+  }
+]
