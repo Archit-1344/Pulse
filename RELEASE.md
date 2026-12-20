@@ -4,6 +4,8 @@ Can a 200-person workshop keep its time when two venues close? In the fictional 
 
 ### Try the planner
 
+**[Launch the live Pulse OS demo](https://pulse-crisis-manager.onrender.com)** — public Render static sandbox; no organiser key required. The full Python solver and optional generative AI integration are available in the local application.
+
 - [Project and launch instructions](https://github.com/Archit-1344/Pulse#start-here)
 - [Download the interactive demo](https://github.com/Archit-1344/Pulse/raw/v2.0.0/Festival-Replay.html) and open it in a desktop browser. Choose **Organiser** for Normal and Emergency modes. The standalone edition uses local Nova commands and fictional data.
 - [Deploy a copy on Render](https://render.com/deploy?repo=https://github.com/Archit-1344/Pulse) or [Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FArchit-1344%2FPulse). These are setup links for hosting your own copy.
