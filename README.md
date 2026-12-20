@@ -10,9 +10,18 @@ The narrated walkthrough uses the full local app and Nova’s built-in guide. Ju
 
 | Document | What it covers |
 |---|---|
+| [AI usage log](PROMPTS.md) | Selected development prompts, AI contributions and checks |
 | [AI use disclosure](docs/Pulse-AI-Use.docx) | Scheduling logic, optional model access, data handling and human review |
 | [Product requirements](docs/Pulse-PRD.docx) | Users, constraints, acceptance tests and judging criteria |
 | [Organiser workflow](docs/Pulse-Workflow.docx) | Setup, both planning modes, all five moves and the final cost check |
+
+## Deploy the interactive demo
+
+[Deploy to Render](https://render.com/deploy?repo=https://github.com/Archit-1344/Pulse) or [deploy to Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FArchit-1344%2FPulse).
+
+Use the repository root. Both configurations run `sh scripts/build-demo.sh` and serve only `public/`. No API key or database is needed. Copy the finished site URL from the hosting dashboard and open it in a private window. Select **Organiser**, then **Emergency** and **Preview next update** to check that the demo works.
+
+This static edition uses fictional data, the recorded reference plans and local Nova commands. Visitors can try their own changes without affecting anyone else. The full server, shared student feed and optional model integration require the local setup below.
 
 ## Start here
 
