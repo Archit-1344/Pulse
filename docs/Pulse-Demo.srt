@@ -1,0 +1,222 @@
+1
+00:00:00,120 --> 00:00:01,382
+Two venues close.
+
+2
+00:00:01,382 --> 00:00:04,747
+A workshop for 200 people loses its room.
+
+3
+00:00:04,747 --> 00:00:06,850
+Which events can we save?
+
+4
+00:00:07,130 --> 00:00:13,029
+Welcome to Pulse, a planner for a
+fictional college festival with 5,000
+attendees.
+
+5
+00:00:13,309 --> 00:00:15,192
+Let's start as a student.
+
+6
+00:00:15,192 --> 00:00:18,958
+Save the opening ceremony, then find it
+again under Saved.
+
+7
+00:00:19,238 --> 00:00:24,226
+On the campus map, select Innovation Hub
+to see what's happening there.
+
+8
+00:00:24,506 --> 00:00:26,714
+Ask Nova about the AI workshop.
+
+9
+00:00:26,714 --> 00:00:30,761
+Right now, it's at Maker Lab at one in the
+afternoon.
+
+10
+00:00:31,041 --> 00:00:32,473
+Now switch to Organiser.
+
+11
+00:00:32,473 --> 00:00:36,769
+The full app asks for a private key from
+the server terminal.
+
+12
+00:00:37,049 --> 00:00:39,341
+In Normal mode, choose Create plan.
+
+13
+00:00:39,341 --> 00:00:43,924
+Start from a blank festival, import a
+file, or edit this example.
+
+14
+00:00:44,204 --> 00:00:47,165
+Here we have ten venues and fifty
+volunteers.
+
+15
+00:00:47,165 --> 00:00:50,127
+Each room has a capacity and a fee.
+
+16
+00:00:50,127 --> 00:00:51,977
+Each volunteer has a shift.
+
+17
+00:00:52,257 --> 00:00:56,902
+For each event, specify the audience size,
+equipment,
+
+18
+00:00:56,902 --> 00:01:00,386
+minimum team, priority, and acceptable
+times.
+
+19
+00:01:00,666 --> 00:01:06,117
+The solver fits all thirty events into the
+starting budget of five lakh rupees.
+
+20
+00:01:06,397 --> 00:01:09,178
+It checks for clashes and assigns
+volunteers.
+
+21
+00:01:09,178 --> 00:01:13,549
+Only a plan that passes an independent
+check can be saved.
+
+22
+00:01:13,829 --> 00:01:17,190
+This view shows who's free in each time
+block,
+
+23
+00:01:17,190 --> 00:01:20,177
+so organisers can see where they have
+backup.
+
+24
+00:01:20,457 --> 00:01:22,033
+Switch to Emergency mode.
+
+25
+00:01:22,033 --> 00:01:25,973
+We'll preview each disruption before we
+commit to a change.
+
+26
+00:01:26,253 --> 00:01:28,536
+At ten, a speaker withdraws.
+
+27
+00:01:28,536 --> 00:01:33,103
+Debate finals needs that speaker, so Pulse
+cancels the event.
+
+28
+00:01:33,383 --> 00:01:35,664
+Five events have already finished.
+
+29
+00:01:35,664 --> 00:01:38,859
+Their rooms, teams and costs stay fixed.
+
+30
+00:01:39,139 --> 00:01:42,946
+At eleven, Maker Lab and Arts Pavilion
+close.
+
+31
+00:01:42,946 --> 00:01:47,229
+The preview shows five moves, with no
+further cancellations.
+
+32
+00:01:47,509 --> 00:01:53,131
+Apply the update, then search the revised
+schedule for the AI workshop.
+
+33
+00:01:53,411 --> 00:01:56,257
+Studio East seats only 120 people.
+
+34
+00:01:56,257 --> 00:02:01,474
+The workshop needs 200, so Pulse moves it
+to Innovation Hub.
+
+35
+00:02:01,754 --> 00:02:07,231
+With 220 seats and five volunteers, it can
+still start at one.
+
+36
+00:02:07,511 --> 00:02:09,335
+What about Code relay?
+
+37
+00:02:09,335 --> 00:02:14,808
+Its 105 participants fit in Studio East,
+freeing up the larger room.
+
+38
+00:02:15,088 --> 00:02:16,685
+Then a sponsor pulls out.
+
+39
+00:02:16,685 --> 00:02:21,476
+A thirty percent cut leaves three and a
+half lakh rupees for the whole day.
+
+40
+00:02:21,756 --> 00:02:26,602
+Cancelling the lowest priority choral
+showcase saves 12,800 rupees.
+
+41
+00:02:26,602 --> 00:02:29,832
+The workshop stays on the programme.
+
+42
+00:02:30,112 --> 00:02:35,708
+At one, 28 volunteers have assignments and
+ten more are on shift and free.
+
+43
+00:02:35,988 --> 00:02:39,096
+Advance the clock to the end of the
+festival.
+
+44
+00:02:39,096 --> 00:02:42,203
+Now we can count the events that actually
+finished.
+
+45
+00:02:42,483 --> 00:02:44,988
+The change log explains each decision.
+
+46
+00:02:44,988 --> 00:02:50,415
+Export the schedule as a spreadsheet, or
+download the full history for review.
+
+47
+00:02:50,695 --> 00:02:54,545
+In this simulation, 28 of 30 events
+finish.
+
+48
+00:02:54,545 --> 00:02:59,840
+Pulse keeps spending within the revised
+budget, with 500 rupees left.

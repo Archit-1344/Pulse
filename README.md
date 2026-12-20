@@ -2,6 +2,18 @@
 
 A college festival planner with a student portal, an organiser console, two scheduling modes and a pop-up assistant named Nova.
 
+## Demo and project documents
+
+[Watch or download the three-minute demo](https://github.com/Archit-1344/Pulse/raw/refs/heads/main/docs/Pulse-Demo.mp4) · [English captions](docs/Pulse-Demo.srt) · [Seven-slide PowerPoint with speaker notes](docs/Pulse-OS.pptx)
+
+The narrated walkthrough uses the full local app and Nova’s built-in guide. Jump to **00:37** for Normal mode, **01:20** for Emergency mode, **01:53** for the workshop decision or **02:15** for the funding cut.
+
+| Document | What it covers |
+|---|---|
+| [AI use disclosure](docs/Pulse-AI-Use.docx) | Scheduling logic, optional model access, data handling and human review |
+| [Product requirements](docs/Pulse-PRD.docx) | Users, constraints, acceptance tests and judging criteria |
+| [Organiser workflow](docs/Pulse-Workflow.docx) | Setup, both planning modes, all five moves and the final cost check |
+
 ## Start here
 
 - **Instant demo** — Open `Festival-Replay.html` in a modern desktop browser. It includes fictional data, the original solver results, both portals, the campus explorer, local assistant commands and a browser planner for custom scenarios. Select **Organiser** to explore controls without a password. This is a sandbox. It simulates both roles in one tab. Changes reset on reload, except for saved event bookmarks. Custom scenarios here use a limited search over feasible assignments and may retain fewer events than CP-SAT. The sample sequence uses the original verified plans.
